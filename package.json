@@ -1,0 +1,12 @@
+{
+  "name": "bella-reliability",
+  "version": "1.0.0",
+  "private": true,
+  "description": "How I test, monitor and secure Bella, my AI voice agent. Reference controls and tests, no dependencies.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
